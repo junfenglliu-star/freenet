@@ -9,7 +9,7 @@ proxies:
   port: 34812
   udp: true
   type: vless
-  uuid: a449d403-11e5-4378-a215-b9b3c1c4e21d
+  uuid: abf51bb0-d189-457f-b081-efc15a10a45d
   tls: true
   reality-opts:
     public-key: 3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU
@@ -20,18 +20,13 @@ proxies:
   grpc-opts:
     grpc-service-name: 7acacc2cc9d3
 - name: 🇨🇿 捷克 (Czech) 02 - xiaohe
-  server: 153.76.190.31
-  port: 2083
+  server: 185.193.90.31
+  port: 443
   udp: true
-  type: vless
-  uuid: d6eb8a46-e6a4-4891-b22e-dfaa609c6afd
-  tls: true
-  servername: speedtestmark.com
+  type: hysteria2
+  password: deveeJ4lIX5ijsl5NTg5_F4qf70aemVk_9g9
+  sni: vpn.line.sdcsduhsdhfgsdf.ru
   skip-cert-verify: false
-  client-fingerprint: ios
-  network: ws
-  ws-opts:
-    path: /vless-ws
 proxy-groups:
 - name: PROXIES
   type: select
