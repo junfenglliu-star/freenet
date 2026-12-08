@@ -6,23 +6,21 @@
     {
       "type": "vless",
       "tag": "🇧🇷 巴西 (Brazil) 01 - xiaohe",
-      "server": "104.21.75.4",
-      "server_port": 443,
-      "uuid": "50414e45-4c5f-5a45-5553-3491f38fc8f6",
+      "server": "172.233.21.78",
+      "server_port": 65008,
+      "uuid": "bb7021de-934a-4d67-a339-9ca00c4ff2f3",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "rezblheru5ds.8cznx9eeukls.workers.dev",
-        "insecure": false,
+        "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/stream/PANEL_ZEUS/3491f38fc8f6/loc-0",
-        "headers": {
-          "Host": "rezblheru5ds.8cznx9eeukls.workers.dev"
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU",
+          "short_id": "1f2519bb96e5589c"
         }
       }
     },

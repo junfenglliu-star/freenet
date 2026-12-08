@@ -18,34 +18,19 @@ proxies:
   servername: storage.yandexcloud.net
   client-fingerprint: firefox
 - name: 🇨🇿 捷克 (Czech) 02 - xiaohe
-  server: 46.8.236.208
-  port: 443
-  udp: true
-  type: vless
-  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
-  tls: true
-  servername: aiyawoqushangtoule.dpdns.org
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /pyip=ProxyIP.LV.CMLiussss.net
-    headers:
-      Host: aiyawoqushangtoule.dpdns.org
-- name: 🇨🇿 捷克 (Czech) 03 - xiaohe
-  server: vde.b.qaz.it.com
+  server: leviko-nl2736.shopingggg.ir
   port: 9543
   udp: true
   type: vless
-  uuid: ff893538-4260-4236-8a20-055e9d45c0ce
+  uuid: 54b7761a-113d-4f4c-8552-95cf3e314f15
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
     public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
     short-id: 123abcdf
   servername: storage.yandexcloud.net
-  client-fingerprint: firefox
-- name: 🇨🇿 捷克 (Czech) 04 - xiaohe
+  client-fingerprint: chrome
+- name: 🇨🇿 捷克 (Czech) 03 - xiaohe
   server: 95.182.80.144
   port: 8443
   udp: true
@@ -65,7 +50,6 @@ proxy-groups:
   - 🇨🇿 捷克 (Czech) 01 - xiaohe
   - 🇨🇿 捷克 (Czech) 02 - xiaohe
   - 🇨🇿 捷克 (Czech) 03 - xiaohe
-  - 🇨🇿 捷克 (Czech) 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -74,6 +58,5 @@ proxy-groups:
   - 🇨🇿 捷克 (Czech) 01 - xiaohe
   - 🇨🇿 捷克 (Czech) 02 - xiaohe
   - 🇨🇿 捷克 (Czech) 03 - xiaohe
-  - 🇨🇿 捷克 (Czech) 04 - xiaohe
 rules:
 - MATCH,PROXIES
