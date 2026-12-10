@@ -9,6 +9,7 @@
       "server": "204.138.145.163",
       "server_port": 443,
       "uuid": "9e92bb57-2332-4c30-bb97-f269a94e53a3",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
         "server_name": "www.microsoft.com",
@@ -26,7 +27,7 @@
     {
       "type": "vless",
       "tag": "🇹🇷 土耳其 (Turkey) 02 (移动家宽) - xiaohe",
-      "server": "188.132.174.106",
+      "server": "38.17.64.196",
       "server_port": 443,
       "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
       "flow": "xtls-rprx-vision",
@@ -45,24 +46,15 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 03 (家宽) - xiaohe",
-      "server": "186.244.245.117",
-      "server_port": 443,
-      "uuid": "996e64f3-33f4-4cf1-8c0b-34221c2660a2",
-      "flow": "xtls-rprx-vision",
+      "type": "trojan",
+      "tag": "🇰🇷 韩国 (South Korea) 03 (家宽) - xiaohe",
+      "server": "ddrr2.tube-cat.com",
+      "server_port": 25476,
+      "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
       "tls": {
         "enabled": true,
-        "server_name": "gateway.icloud.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0",
-          "short_id": "c5265be9bcd5c30c"
-        }
+        "server_name": "r.KR3.cat.bilibili.com",
+        "insecure": true
       }
     },
     {
@@ -72,7 +64,7 @@
         "auto",
         "🇺🇸 美国 (United States) 01 (家宽) - xiaohe",
         "🇹🇷 土耳其 (Turkey) 02 (移动家宽) - xiaohe",
-        "🇺🇸 美国 (United States) 03 (家宽) - xiaohe"
+        "🇰🇷 韩国 (South Korea) 03 (家宽) - xiaohe"
       ]
     },
     {
@@ -81,7 +73,7 @@
       "outbounds": [
         "🇺🇸 美国 (United States) 01 (家宽) - xiaohe",
         "🇹🇷 土耳其 (Turkey) 02 (移动家宽) - xiaohe",
-        "🇺🇸 美国 (United States) 03 (家宽) - xiaohe"
+        "🇰🇷 韩国 (South Korea) 03 (家宽) - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
