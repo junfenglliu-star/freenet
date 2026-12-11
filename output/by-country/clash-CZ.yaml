@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇿 捷克 (Czech) 01 - xiaohe
-  server: 195.133.93.179
+  server: 195.133.93.227
   port: 9543
   udp: true
   type: vless
@@ -18,57 +18,33 @@ proxies:
   servername: storage.yandexcloud.net
   client-fingerprint: firefox
 - name: 🇨🇿 捷克 (Czech) 02 - xiaohe
-  server: 195.133.93.179
-  port: 9543
+  server: 172.67.166.74
+  port: 2087
   udp: true
   type: vless
-  uuid: 54b7761a-113d-4f4c-8552-95cf3e314f15
-  flow: xtls-rprx-vision
+  uuid: 62282cac-e061-44e2-b071-3dddd96cb977
   tls: true
-  reality-opts:
-    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
-    short-id: 123abcdf
-  servername: storage.yandexcloud.net
-  client-fingerprint: firefox
+  servername: zardaloo.soblink.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /stream/DEVCOP/3dddd96cb977/loc-0?ed=2048
+    headers:
+      Host: zardaloo.soblink.workers.dev
 - name: 🇨🇿 捷克 (Czech) 03 - xiaohe
-  server: 195.133.93.227
-  port: 9543
+  server: 95.182.87.188
+  port: 8443
   udp: true
   type: vless
-  uuid: 3d8554fe-5048-49cb-851c-b5f7074dd83b
+  uuid: d639b803-3748-4883-824f-a9816fa082db
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
-    short-id: 123abcdf
-  servername: storage.yandexcloud.net
+    public-key: okbRy4yKxfETTJy2lbf2XWZOd7pT0a68D2IpgdpbOSU
+    short-id: 9c6e9c8b
+  servername: learn.microsoft.com
   client-fingerprint: firefox
-- name: 🇨🇿 捷克 (Czech) 04 - xiaohe
-  server: 195.133.93.227
-  port: 9543
-  udp: true
-  type: vless
-  uuid: 54b7761a-113d-4f4c-8552-95cf3e314f15
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
-    short-id: 123abcdf
-  servername: storage.yandexcloud.net
-  client-fingerprint: firefox
-- name: 🇨🇿 捷克 (Czech) 05 - xiaohe
-  server: leviko-nl2736.shopingggg.ir
-  port: 9543
-  udp: true
-  type: vless
-  uuid: 54b7761a-113d-4f4c-8552-95cf3e314f15
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
-    short-id: 123abcdf
-  servername: storage.yandexcloud.net
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -77,8 +53,6 @@ proxy-groups:
   - 🇨🇿 捷克 (Czech) 01 - xiaohe
   - 🇨🇿 捷克 (Czech) 02 - xiaohe
   - 🇨🇿 捷克 (Czech) 03 - xiaohe
-  - 🇨🇿 捷克 (Czech) 04 - xiaohe
-  - 🇨🇿 捷克 (Czech) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -87,7 +61,5 @@ proxy-groups:
   - 🇨🇿 捷克 (Czech) 01 - xiaohe
   - 🇨🇿 捷克 (Czech) 02 - xiaohe
   - 🇨🇿 捷克 (Czech) 03 - xiaohe
-  - 🇨🇿 捷克 (Czech) 04 - xiaohe
-  - 🇨🇿 捷克 (Czech) 05 - xiaohe
 rules:
 - MATCH,PROXIES

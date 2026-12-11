@@ -15,7 +15,11 @@
         "insecure": false,
         "alpn": [
           "h2"
-        ]
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
       },
       "transport": {
         "type": "grpc",
@@ -32,12 +36,9 @@
         "enabled": true,
         "server_name": "pages-q2dd.sagereef.org",
         "insecure": false,
-        "alpn": [
-          "h2"
-        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         }
       },
       "transport": {
@@ -55,10 +56,9 @@
         "enabled": true,
         "server_name": "shop-2pbd.sagereef.org",
         "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
+        "alpn": [
+          "h2"
+        ]
       },
       "transport": {
         "type": "grpc",
