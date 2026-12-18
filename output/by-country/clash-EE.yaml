@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇪 爱沙尼亚 (Estonia) 01 - xiaohe
-  server: 5.253.176.70
+  server: 158.173.197.9
   port: 19999
   udp: true
   type: ss
@@ -23,7 +23,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: chrome
 - name: 🇪🇪 爱沙尼亚 (Estonia) 03 - xiaohe
   server: 158.173.197.16
   port: 52014
@@ -36,7 +36,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: ''
+  client-fingerprint: chrome
 - name: 🇪🇪 爱沙尼亚 (Estonia) 04 - xiaohe
   server: 158.173.197.15
   port: 11371
@@ -60,42 +60,23 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇪🇪 爱沙尼亚 (Estonia) 06 - xiaohe
-  server: 109.120.155.155
-  port: 444
+  server: 5.253.176.70
+  port: 19999
   udp: true
-  type: vless
-  uuid: c325206e-0f0c-4472-9d76-43e9b9b2ef63
-  tls: true
-  servername: bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇪🇪 爱沙尼亚 (Estonia) 07 - xiaohe
-  server: 104.16.80.73
-  port: 2095
-  udp: true
-  type: vless
-  uuid: ed809ef1-338d-4355-b9e8-2de0e522202f
-  network: httpupgrade
-  httpupgrade-opts:
-    path: /
-    headers:
-      Host: xn--alspeedtest.net.onlinewebsite24.ir
-- name: 🇪🇪 爱沙尼亚 (Estonia) 08 - xiaohe
-  server: cf2d43t.de1.safetunn.shop
+  server: c13106t.de1.safetunn.shop
   port: 443
   udp: true
   type: vless
   uuid: cd4d6821-8096-4f63-b853-9e587d72dadc
   tls: true
   reality-opts:
-    public-key: M5EtxzswJ_NdHNMBs2wqpZOlkSMQ5UiEj4yIzHgLfWU
-    short-id: 714d0097f01d1fed
-  servername: cf2d43t.de1.safetunn.shop
+    public-key: x38D4D6Zy5NGwrhVbv-awbv5-axt_AXcR02vnrFbvgc
+    short-id: 211d577f57ace234
+  servername: c13106t.de1.safetunn.shop
   client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
@@ -109,7 +90,6 @@ proxy-groups:
   - 🇪🇪 爱沙尼亚 (Estonia) 05 - xiaohe
   - 🇪🇪 爱沙尼亚 (Estonia) 06 - xiaohe
   - 🇪🇪 爱沙尼亚 (Estonia) 07 - xiaohe
-  - 🇪🇪 爱沙尼亚 (Estonia) 08 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -122,6 +102,5 @@ proxy-groups:
   - 🇪🇪 爱沙尼亚 (Estonia) 05 - xiaohe
   - 🇪🇪 爱沙尼亚 (Estonia) 06 - xiaohe
   - 🇪🇪 爱沙尼亚 (Estonia) 07 - xiaohe
-  - 🇪🇪 爱沙尼亚 (Estonia) 08 - xiaohe
 rules:
 - MATCH,PROXIES
