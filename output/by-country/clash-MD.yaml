@@ -43,9 +43,9 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 - name: 🇲🇩 摩尔多瓦 (Moldova) 05 - xiaohe
-  server: 158.173.196.72
+  server: 158.173.196.81
   port: 1270
   udp: true
   type: vmess
@@ -56,8 +56,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇲🇩 摩尔多瓦 (Moldova) 06 - xiaohe
-  server: 158.173.196.81
-  port: 1270
+  server: 158.173.196.79
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -78,8 +78,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇲🇩 摩尔多瓦 (Moldova) 08 - xiaohe
-  server: 158.173.196.79
-  port: 11371
+  server: 158.173.196.72
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -88,19 +88,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇲🇩 摩尔多瓦 (Moldova) 09 - xiaohe
-  server: 195.20.19.203
-  port: 443
-  udp: true
-  type: vless
-  uuid: 0bffd813-8ab5-490d-8a75-681661ca5481
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: NZyZcaGHgMSukCFHiZp2wFpAjqtZ-Ygpp0TPyVbpU1s
-    short-id: 5b98ad2859b5669b
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -114,7 +101,6 @@ proxy-groups:
   - 🇲🇩 摩尔多瓦 (Moldova) 06 - xiaohe
   - 🇲🇩 摩尔多瓦 (Moldova) 07 - xiaohe
   - 🇲🇩 摩尔多瓦 (Moldova) 08 - xiaohe
-  - 🇲🇩 摩尔多瓦 (Moldova) 09 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -128,6 +114,5 @@ proxy-groups:
   - 🇲🇩 摩尔多瓦 (Moldova) 06 - xiaohe
   - 🇲🇩 摩尔多瓦 (Moldova) 07 - xiaohe
   - 🇲🇩 摩尔多瓦 (Moldova) 08 - xiaohe
-  - 🇲🇩 摩尔多瓦 (Moldova) 09 - xiaohe
 rules:
 - MATCH,PROXIES

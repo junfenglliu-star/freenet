@@ -52,7 +52,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -64,7 +64,7 @@
     {
       "type": "vmess",
       "tag": "🇲🇩 摩尔多瓦 (Moldova) 05 - xiaohe",
-      "server": "158.173.196.72",
+      "server": "158.173.196.81",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -77,8 +77,8 @@
     {
       "type": "vmess",
       "tag": "🇲🇩 摩尔多瓦 (Moldova) 06 - xiaohe",
-      "server": "158.173.196.81",
-      "server_port": 1270,
+      "server": "158.173.196.79",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -103,35 +103,14 @@
     {
       "type": "vmess",
       "tag": "🇲🇩 摩尔多瓦 (Moldova) 08 - xiaohe",
-      "server": "158.173.196.79",
-      "server_port": 11371,
+      "server": "158.173.196.72",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
         "enabled": true,
         "server_name": "xmfhlpy.com",
         "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇲🇩 摩尔多瓦 (Moldova) 09 - xiaohe",
-      "server": "195.20.19.203",
-      "server_port": 443,
-      "uuid": "0bffd813-8ab5-490d-8a75-681661ca5481",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.ubuntu.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "NZyZcaGHgMSukCFHiZp2wFpAjqtZ-Ygpp0TPyVbpU1s",
-          "short_id": "5b98ad2859b5669b"
-        }
       }
     },
     {
@@ -146,8 +125,7 @@
         "🇲🇩 摩尔多瓦 (Moldova) 05 - xiaohe",
         "🇲🇩 摩尔多瓦 (Moldova) 06 - xiaohe",
         "🇲🇩 摩尔多瓦 (Moldova) 07 - xiaohe",
-        "🇲🇩 摩尔多瓦 (Moldova) 08 - xiaohe",
-        "🇲🇩 摩尔多瓦 (Moldova) 09 - xiaohe"
+        "🇲🇩 摩尔多瓦 (Moldova) 08 - xiaohe"
       ]
     },
     {
@@ -161,8 +139,7 @@
         "🇲🇩 摩尔多瓦 (Moldova) 05 - xiaohe",
         "🇲🇩 摩尔多瓦 (Moldova) 06 - xiaohe",
         "🇲🇩 摩尔多瓦 (Moldova) 07 - xiaohe",
-        "🇲🇩 摩尔多瓦 (Moldova) 08 - xiaohe",
-        "🇲🇩 摩尔多瓦 (Moldova) 09 - xiaohe"
+        "🇲🇩 摩尔多瓦 (Moldova) 08 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
