@@ -16,7 +16,7 @@ proxies:
     public-key: kZW07oEpyKVyNC17AFRYRxpBNMIl4dvg0cke2jWVdmw
     short-id: cd62f7ddf72a2dcc
   servername: www.ubuntu.com
-  client-fingerprint: ''
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
